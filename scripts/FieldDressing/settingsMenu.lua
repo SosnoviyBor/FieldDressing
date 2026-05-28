@@ -2,8 +2,8 @@
 local I = require('openmw.interfaces')
 
 I.Settings.registerPage {
-    key = 'BoonsAndBurdens',
-    l10n = 'BoonsAndBurdens',
+    key = 'FieldDressing',
+    l10n = 'FieldDressing',
     name = 'page_name',
     description = 'page_description',
 }
