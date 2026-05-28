@@ -1,0 +1,8 @@
+- id: guar
+  drops:
+    ingred_scrib_jelly_01:
+      weight: 30
+      minAmount: 1
+      maxAmount: 2
+    nil:
+      weight: 30

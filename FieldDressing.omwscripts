@@ -1,0 +1,6 @@
+PLAYER: scripts/FieldDressing/player.lua
+CREATURE: scripts/FieldDressing/creature.lua
+GLOBAL: scripts/FieldDressing/global.lua
+
+MENU: scripts/FieldDressing/settingsMenu.lua
+GLOBAL: scripts/FieldDressing/settingsGlobal.lua
